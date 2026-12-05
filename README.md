@@ -10,9 +10,7 @@
 
 ### About me
 
-- I enjoy **low-level programming** and breaking things to understand how they work
-- Daily-driving **Linux** & **BSD**
-- Currently exploring **network programming**, **security** and **performance**
+🙂
 
 ---
 
@@ -28,19 +26,10 @@
   <img src="./itwroks.png" alt="It works... why? / It doesn't work... why?" width="640" />
 </div>
 
----
 
-### GitHub stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mr-dev-null&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-dev-null&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</div>
-
----
 
 <div align="center">
 
-[Telegram](https://t.me/) · [GitHub](https://github.com/mr-dev-null)
+[Telegram](https://t.me/) · [Blog](https://mr-dev-null.github.io/)
 
 </div>
