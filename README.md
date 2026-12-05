@@ -1,47 +1,46 @@
-### Contact me: [@](https://t.me/)
+<div align="center">
 
-Hi all, I'm **Mohammad**! 👋 
+# Hi, I'm Mohammad 👋
 
-<p align="center">
-  <img alt="Stars" src="https://img.shields.io/github/stars/mohammad-kh1?label=Stars" />
-  <img alt="Visitors" src="https://visitor-badge.laobi.icu/badge?page_id=mohammad-kh1" />
-    <br>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F7B32B&center=true&vCenter=true&width=620&lines=It+works...+why%3F;It+doesn%27t+work...+why%3F;Low-level+%26+systems+programming;Linux+%7C+PHP+%7C+Python+%7C+Go+%7C+C" alt="Typing SVG" />
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,python,go,c,bsd,linux" />
-  </a>
-</p>
-<hr>
-<br>
+</div>
 
-## My favorite projects
+---
 
-<table align="center">
-  <thead>
-    <tr>
-      <td><b>PROJECT</b></td>
-      <td><b>STARS</b></td>
-      <td><b>FORKS</b></td>
-      <td></td>
-      <td><b>PROJECT</b></td>
-      <td><b>STARS</b></td>
-      <td><b>FORKS</b></td>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-        <td><a href="https://github.com/mohammad-kh1/go-coreutils"><b>Coreutils</b></a></td>
-        <td><img src="https://img.shields.io/github/stars/mohammad-kh1/go-coreutils?style=flat-square&labelColor=3d3d3d&color=ab3300&label=%E2%AD%90"></td>
-        <td><img src="https://img.shields.io/github/forks/mohammad-kh1/go-coreutils?style=flat-square&labelColor=3d3d3d&color=0038c4&label=%F0%9F%8C%B1"></td>
-        <td></td>
-        <td><a href="https://github.com/mohammad-kh1/super-awesome"><b>Super Awesome</b></a></td>
-        <td><img src="https://img.shields.io/github/stars/mohammad-kh1/super-awesome?style=flat-square&labelColor=3d3d3d&color=ab3300&label=%E2%AD%90"></td>
-        <td><img src="https://img.shields.io/github/forks/mohammad-kh1/super-awesome?style=flat-square&labelColor=3d3d3d&color=0038c4&label=%F0%9F%8C%B1"></td>
-    </tr>
- </tbody>
+### About me
 
-</table>
-</hr>
+- I enjoy **low-level programming** and breaking things to understand how they work
+- Daily-driving **Linux** & **BSD**
+- Currently exploring **network programming**, **security** and **performance**
 
+---
+
+### Tech stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=php,python,go,c,cpp,bsd,linux&theme=dark" alt="Tech stack" />
+</div>
+
+---
+
+<div align="center">
+  <img src="./itwroks.png" alt="It works... why? / It doesn't work... why?" width="640" />
+</div>
+
+---
+
+### GitHub stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mr-dev-null&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-dev-null&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</div>
+
+---
+
+<div align="center">
+
+[Telegram](https://t.me/) · [GitHub](https://github.com/mr-dev-null)
+
+</div>
